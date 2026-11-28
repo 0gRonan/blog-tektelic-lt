@@ -1,0 +1,60 @@
+# ---------------------------------------------------------------
+# LAUNCH SWITCH: keep `false` until Eric approves publication.
+# false -> <meta robots noindex,nofollow> everywhere + robots.txt Disallow: /
+# true  -> indexable, robots.txt allows crawling and points to sitemap.xml
+# ---------------------------------------------------------------
+launched: false
+
+title: TEKTELIC tinklaraštis
+site_name: TEKTELIC Lietuva
+description: Straipsniai apie LoRaWAN, IoT jutiklius ir belaidę stebėseną Lietuvoje.
+lang: lt
+locale: lt_LT
+url: https://blog.tektelic.lt
+baseurl: ''
+main_site: https://tektelic.lt
+contact_url: https://tektelic.lt/kontaktai
+privacy_url: https://tektelic.lt/privatumo-politika
+legal_entity: 0g Baltics UAB
+legal_lines:
+- Reg. Nr. 305206975
+- PVM LT100012567112
+- A. Goštauto g. 8-358, LT-01108 Vilnius
+contact_email: info@0gbaltics.com
+contact_phone: +370 606 66052
+og_image: /assets/img/og-default.png
+nav:
+- label: Produktai
+  url: https://tektelic.lt/produktai
+- label: Sprendimai
+  url: https://tektelic.lt/sprendimai
+- label: Apie mus
+  url: https://tektelic.lt/apie-mus
+- label: Kontaktai
+  url: https://tektelic.lt/kontaktai
+t:
+  blog: Tinklaraštis
+  skip: Pereiti prie turinio
+  back_to_blog: Į tinklaraštį
+  read_more: Skaityti toliau
+  empty_title: Netrukus
+  empty_text: Čia netrukus pasirodys straipsniai apie LoRaWAN, daiktų internetą ir belaidę stebėseną.
+  cta_title: Planuojate IoT projektą?
+  cta_text: Papasakokite apie savo projektą — padėsime pasirinkti tinkamus LoRaWAN šliuzus ir jutiklius.
+  cta_button: Gauti pasiūlymą
+  footer_tagline: TEKTELIC LoRaWAN šliuzai ir jutikliai jūsų daiktų interneto (IoT) projektui Lietuvoje.
+  footer_links: Nuorodos
+  footer_operator: Operatorius
+  privacy: Privatumo politika
+  copyright: TEKTELIC yra gamintojo prekių ženklas. Visos teisės saugomos.
+  not_found: Puslapis nerastas.
+permalink: /:title/
+timezone: Europe/Riga
+markdown: kramdown
+future: false
+exclude:
+- README.md
+- LICENSE
+- Gemfile
+- Gemfile.lock
+- node_modules
