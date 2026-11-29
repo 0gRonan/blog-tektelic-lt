@@ -2,7 +2,7 @@
 layout: post
 title: "Kaip pasirinkti dirvožemio drėgmės jutiklį"
 description: "Kuo skiriasi tūrinis vandens kiekis ir dirvožemio vandens įtempis, kokiame gylyje montuoti jutiklį ir kaip LoRaWAN perduoda duomenis iš lauko."
-date: 2026-11-29 11:00:00 +0200
+date: 2026-11-29 09:00:00 +0200
 slug: dirvozemio-dregmes-jutikliai-kaip-pasirinkti
 lang: lt
 ---
