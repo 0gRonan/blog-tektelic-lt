@@ -5,8 +5,15 @@ description: "Kuo skiriasi tūrinis vandens kiekis ir dirvožemio vandens įtemp
 date: 2026-11-29 09:00:00 +0200
 slug: dirvozemio-dregmes-jutikliai-kaip-pasirinkti
 lang: lt
+image: /assets/img/posts/soil-moisture-sensors.webp
+image_alt: "Dirvožemio drėgmės jutiklis šaknų zonoje, skirtas laistymo sprendimams"
+image_source: https://tektelic.com/expertise/soil-moisture-sensors/
+translations:
+  lt: https://blog.tektelic.lt/dirvozemio-dregmes-jutikliai-kaip-pasirinkti/
+  lv: https://blog.tektelic.lv/augsnes-mitruma-sensori-ka-izveleties/
+  et: https://tektelic.ee/blogi/mullaniiskuse-andurid-kuidas-valida/
+  fi: https://tektelic.fi/blogi/maankosteusanturit-kuinka-valita/
 ---
-
 Laistymas pagal kalendorių ar pagal paviršiaus išvaizdą dažnai palieka svarbius klausimus be atsakymo: ar vanduo pasiekė gilesnes šaknis, ar jis jau nutekėjo pro šaknų zoną, ir ar augalai dar gali paimti tą vandenį, kuris dirvožemyje liko. Dirvožemio drėgmės jutiklis šiuos spėjimus pakeičia skaičiumi iš pačios šaknų zonos, jei tik parenkamas tinkamas matavimas, gylis ir duomenų perdavimo būdas.
 
 ## Du skirtingi dydžiai: kiek vandens ir kaip stipriai jis laikomas
@@ -37,4 +44,4 @@ Duomenys naudingi tik tada, kai pasiekia tą, kas priima sprendimą. Kai jutikli
 
 TEKTELIC produktus Lietuvoje tiekia 0g Baltics UAB. Jei planuojate jutiklių tinklą laukuose, padėsime parinkti matavimą, gylius ir šliuzus.
 
-Šaltinis: [TEKTELIC](https://tektelic.com/expertise/soil-moisture-sensors/)
+Šaltinis ir nuotrauka: [TEKTELIC](https://tektelic.com/expertise/soil-moisture-sensors/)
