@@ -1,0 +1,30 @@
+# TEKTELIC tinklaraštis
+
+> Straipsniai apie LoRaWAN, IoT jutiklius ir belaidę stebėseną Lietuvoje.
+
+Language: Lietuvių (lt). Site: https://blog.tektelic.lt/
+
+## English summary
+
+TEKTELIC Lietuva blog — Lithuanian articles about LoRaWAN, IoT sensors and wireless monitoring in Lithuania.
+
+## Contact
+
+- Email: info@0gbaltics.com
+- Phone: +37060666052
+
+## Key pages
+
+- [TEKTELIC tinklaraštis](https://blog.tektelic.lt/): Straipsniai apie LoRaWAN, IoT jutiklius ir belaidę stebėseną Lietuvoje.
+- [Temperatūros stebėjimas be debesijos: sistema jūsų serveryje | TEKTELIC tinklaraštis](https://blog.tektelic.lt/temperaturos-stebejimas-be-debesijos/): Kodėl įmonės LoRaWAN temperatūros ir drėgmės stebėjimą laiko savo serveryje: architektūra, aliarmai ir diegimas be prenumeratos.
+- [Energijos taupymas pastatuose: LoRaWAN jutikliai, kurie papildo esamą BMS | TEKTELIC tinklaraštis](https://blog.tektelic.lt/energijos-taupymas-pastatuose-lorawan-bms/): Kaip CO2, užimtumo ir temperatūros jutikliai su LoRaWAN padeda mažinti šildymo, vėdinimo ir apšvietimo sąnaudas nekeičiant esamos BMS.
+- [WBGT daviklis: kodėl vien oro temperatūros nepakanka karščio rizikai įvertinti | TEKTELIC tinklaraštis](https://blog.tektelic.lt/wbgt-karscio-streso-daviklis/): Kas yra WBGT, kaip jis matuojamas ir kodėl vieno temperatūros daviklio nepakanka karščio stresui vertinti. TEKTELIC LoRaWAN WBGT daviklis.
+- [LoRaWAN šliuzo žaibosauga: integruota ar pridėta | TEKTELIC tinklaraštis](https://blog.tektelic.lt/lorawan-sliuzu-zaibosauga/): Kodėl du lauko šliuzai gali būti abu „apsaugoti nuo žaibo“, bet audroje elgtis skirtingai, ir ko klausti prieš perkant.
+- [Kaip pasirinkti dirvožemio drėgmės jutiklį | TEKTELIC tinklaraštis](https://blog.tektelic.lt/dirvozemio-dregmes-jutikliai-kaip-pasirinkti/): Kuo skiriasi tūrinis vandens kiekis ir dirvožemio vandens įtempis, kokiame gylyje montuoti jutiklį ir kaip LoRaWAN perduoda duomenis iš lauko.
+- [AMR ar AMI: kaip pasirinkti išmaniųjų skaitiklių nuskaitymą | TEKTELIC tinklaraštis](https://blog.tektelic.lt/amr-ar-ami-ismanieji-skaitikliai/): Kuo skiriasi važiuojant nuskaitoma sistema (AMR) nuo nuolatinio AMI tinklo, ką tai reiškia nuotėkiams ir kaip LoRaWAN sujungia skaitiklius.
+- [Aktyvų sekimas: BLE ir GNSS priklausomai nuo naudojimo | TEKTELIC tinklaraštis](https://blog.tektelic.lt/turto-sekimas-ble-ir-gnss/): Kada naudoti BLE, kada GNSS ir kada Wi-Fi sekimui — ir kaip pasirinkti tarp SPARROW, STORK ir ORCA priklausomai nuo aplinkos.
+- [Temperatūros ir šaldymo grandinės stebėjimas | TEKTELIC tinklaraštis](https://blog.tektelic.lt/temperaturos-ir-saltosios-grandines-stebesena/): Kaip su LoRaWAN temperatūros jutikliais ir išorinėmis zondomis nuolat stebėti šaldytuvus, šaldiklius ir šaldymo grandinę.
+- [Vandens nuotėkio nustatymas pastatuose: kaip apsaugoti patalpas | TEKTELIC tinklaraštis](https://blog.tektelic.lt/vandens-nuotekio-aptikimas-pastatuose/): Kaip su LoRaWAN jutikliais ir vandens nuotėkio zondais anksti nustatyti nuotėkius serverių ir techninėse patalpose, prieš atsirandant rimtiems pažeidimams.
+- [BREEZE ir BREEZE-V: skirtumai ir pasirinkimas pagal poreikį | TEKTELIC tinklaraštis](https://blog.tektelic.lt/breeze-ir-breeze-v-skirtumai/): BREEZE ir BREEZE-V matuoja tą pačią oro kokybę, tačiau skiriasi buvimo nustatymu. Kaip pasirinkti tinkamą modelį.
+- [CO₂ stebėjimas mokyklose ir biuruose: kodėl ir kaip | TEKTELIC tinklaraštis](https://blog.tektelic.lt/co2-stebejimas-mokyklose-ir-biuruose/): Kodėl CO₂ lygis veikia koncentraciją ir savijautą, ir kaip su LoRaWAN jutikliais jį nuolat matuoti mokyklose ir biuruose.
+- [Kaip pasirinkti LoRaWAN vartą projektui Lietuvoje | TEKTELIC tinklaraštis](https://blog.tektelic.lt/kaip-pasirinkti-lorawan-sliuza/): Praktinis vadovas LoRaWAN vartų pasirinkimui: patalpų ar lauko montavimas, kanalų skaičius, apsaugos klasė ir ryšys su tinklo serveriu.
